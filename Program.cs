@@ -9,7 +9,7 @@
             Console.Write("(espresso, latte, macchiato, cappuccino, cortado, mocca, americano, kopi luwak, filter):");
             string type = Console.ReadLine();
 
-            Console.WriteLine("Do you want something else? (cow milk, soy milk, oat milk, almond milk, breast milk, no, piss ):");
+            Console.WriteLine("Do you want something else? (cow milk, soy milk, oat milk, almond milk, breast milk, no milk, piss ):");
             string milk = Console.ReadLine();
 
             Coffee order = new Coffee(type, milk);

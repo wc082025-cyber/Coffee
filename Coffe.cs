@@ -20,12 +20,15 @@ namespace Coffee
         public void ShowOrder()
         {
             Console.WriteLine($"You have ordered:{Type} with {Milk}.");
+            
+            string milkLower = Milk.ToLower();
+            string typeLower = Type.ToLower();
 
-            if (Type.ToLower() == "espresso" && string.IsNullOrWhiteSpace(Milk))
+            if (typeLower == "espresso" && (string.IsNullOrWhiteSpace(Milk) || milkLower == "no milk"))
             {
                 Console.WriteLine("One Espresso coming right up.");
             }
-            else if (Milk.ToLower() == "breast milk")
+            else if (milkLower == "breast milk")
             {
                 Console.WriteLine("I knew you was a pervert. Get the fuck out before I call the police!");
             }
