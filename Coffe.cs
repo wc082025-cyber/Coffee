@@ -20,7 +20,7 @@ namespace Coffee
         public void ShowOrder()
         {
             Console.WriteLine($"You have ordered:{Type} with {Milk}.");
-            
+
             string milkLower = Milk.ToLower();
             string typeLower = Type.ToLower();
 

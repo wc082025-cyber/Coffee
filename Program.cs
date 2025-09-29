@@ -4,6 +4,8 @@
     {
         static void Main(string[] args)
         {
+            Console.Clear();
+
             Console.WriteLine("Welcome to elitist coffe, may I take your order?");
             Console.WriteLine("Choose type of coffee carefully, we will judge you depending on choice");
             Console.Write("(espresso, latte, macchiato, cappuccino, cortado, mocca, americano, kopi luwak, filter):");
